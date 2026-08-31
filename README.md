@@ -46,7 +46,7 @@ Read [DOCUMENTATION.md](DOCUMENTATION.md) for:
 - OpenGL support required by Raylib
 
 The project does not bundle font files.
-If needed, the JetBrainsMono font can be downloaded [at this link](https://www.jetbrains.com/lp/mono/#how-to-install), an following the instructions.
+If needed, the JetBrainsMono font can be downloaded [at this link](https://www.jetbrains.com/lp/mono/#how-to-install), and following the instructions.
 On Linux it tries installed JetBrainsMono Nerd Font paths first on Omarchy/Arch, then JetBrains Mono, Noto, DejaVu, and Liberation.
 On MacOs it tries installed JetBrainsMono Nerd Font paths first on ~/Library/Fonts then on /Library/Fonts, then Barlow.
 Raylib's built-in font is the final fallback.
